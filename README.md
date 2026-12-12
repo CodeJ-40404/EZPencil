@@ -20,7 +20,7 @@
 ---
 
 ## 版权声明
-EZPencil遵从开源[GPL协议](https://github.com/CodeJ-40404/EZPencil?tab=GPL-2.0-1-ov-file)，**请任何基于EZPencil的衍生作品，也以GPL协议开源发布。**
+EZPencil 遵从开源[GPL协议](https://github.com/CodeJ-40404/EZPencil?tab=GPL-2.0-1-ov-file)，而不是允许闭源的 MIT 协议。**请任何基于 EZPencil 的衍生作品，也以 GPL 协议开源发布。**
 
 ## 这是什么
 
