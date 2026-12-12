@@ -19,6 +19,9 @@
 
 ---
 
+## 版权声明
+EZPencil遵从开源[GPL协议](https://github.com/CodeJ-40404/EZPencil?tab=GPL-2.0-1-ov-file)，**请任何基于EZPencil的衍生作品，也以GPL协议开源发布。**
+
 ## 这是什么
 
 EZPencil（EZP，源文件后缀 `.ezp`）是一门描述**平面几何作图**的声明式语言。你写的是“图形满足什么关系”，而不是“笔从哪里画到哪里”。
